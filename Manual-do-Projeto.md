@@ -3,9 +3,13 @@ Welcome to the PROJETO wiki! (Bem-vindos à Wiki do PROJETO)
   Este programa tem como função ler um arquivo contendo um circuito lógico em formato txt, com endereço digitado pelo usuário, e então, retornar o resultado em formato tabela-verdade para todas as combinações possíveis. O formato do arquivo txt deverá estar conforme o seguinte exemplo:
   
 CIRCUIT Expressao logica //nome do arquivo após o CIRCUIT
+
 NOT 1 4
+
 AND 2 3 8 //uma porta lógica "e" entradas 2 e 3 saída 8
+
 NOR 4 8 7
+
 AND 1 7 5
 AND 2 5 6
 INPUT 1 A //uma entrada A na porta 1
