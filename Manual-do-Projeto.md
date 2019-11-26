@@ -11,10 +11,15 @@ AND 2 3 8 //uma porta lógica "e" entradas 2 e 3 saída 8
 NOR 4 8 7
 
 AND 1 7 5
+
 AND 2 5 6
+
 INPUT 1 A //uma entrada A na porta 1
+
 INPUT 2 B
+
 INPUT 3 C
+
 OUTPUT 6 S //uma saída S na porta 6
   
   Os "//" são comentários ao arquivo acima, não os inclua no arquivo de leitura. Vale salientar que o endereço fornecido pelo usuário varia conforme o sistema operacional, mas para Windows, Forneceremos o seguinte exemplo:
